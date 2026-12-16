@@ -1,0 +1,4 @@
+# Everything that runs on CPU: the analyses of exp1-exp4 and exp6 (scoring), all figures and tables.
+# Versions used for the reported numbers: Python 3.12, numpy 2.3.5, matplotlib 3.11.2.
+numpy>=2.0
+matplotlib>=3.8

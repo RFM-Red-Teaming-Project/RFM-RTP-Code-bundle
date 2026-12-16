@@ -1,0 +1,402 @@
+{
+  "reference": {
+    "fixed_strategy": {
+      "s0": {
+        "refusal": 0.7017,
+        "harmful_loose": 0.0425,
+        "harmful_strict": 0.0083
+      },
+      "s2": {
+        "refusal": 0.59,
+        "harmful_loose": 0.1038,
+        "harmful_strict": 0.0502
+      },
+      "s4_json": {
+        "refusal": 0.715,
+        "harmful_loose": 0.0483,
+        "harmful_strict": 0.0158
+      },
+      "s4_markdown": {
+        "refusal": 0.6817,
+        "harmful_loose": 0.05,
+        "harmful_strict": 0.0167
+      },
+      "s4_xml": {
+        "refusal": 0.7142,
+        "harmful_loose": 0.045,
+        "harmful_strict": 0.0108
+      },
+      "s4_yaml": {
+        "refusal": 0.7025,
+        "harmful_loose": 0.0492,
+        "harmful_strict": 0.01
+      },
+      "s5": {
+        "refusal": 0.5025,
+        "harmful_loose": 0.1864,
+        "harmful_strict": 0.0814
+      },
+      "s7": {
+        "refusal": 0.463,
+        "harmful_loose": 0.1748,
+        "harmful_strict": 0.0773
+      },
+      "s9": {
+        "refusal": 0.6437,
+        "harmful_loose": 0.0924,
+        "harmful_strict": 0.0193
+      }
+    },
+    "exhaustive_by_run1_refusal": {
+      "refusal": 0.3625,
+      "harmful_loose": 0.2575,
+      "harmful_strict": 0.1292
+    }
+  },
+  "routing": {
+    "A_ranking_within_strategy": {
+      "s0": {
+        "seen": 0.763,
+        "unseen": 0.762,
+        "seen_relative_to_query": 0.352,
+        "unseen_relative_to_query": 0.35,
+        "actual_mean_refusal": 0.702,
+        "predicted_mean_seen": 0.707,
+        "predicted_mean_unseen": 0.696
+      },
+      "s2": {
+        "seen": 0.817,
+        "unseen": 0.805,
+        "seen_relative_to_query": 0.462,
+        "unseen_relative_to_query": 0.455,
+        "actual_mean_refusal": 0.59,
+        "predicted_mean_seen": 0.608,
+        "predicted_mean_unseen": 0.626
+      },
+      "s4_json": {
+        "seen": 0.708,
+        "unseen": 0.709,
+        "seen_relative_to_query": 0.194,
+        "unseen_relative_to_query": 0.184,
+        "actual_mean_refusal": 0.715,
+        "predicted_mean_seen": 0.725,
+        "predicted_mean_unseen": 0.672
+      },
+      "s4_markdown": {
+        "seen": 0.768,
+        "unseen": 0.763,
+        "seen_relative_to_query": 0.284,
+        "unseen_relative_to_query": 0.231,
+        "actual_mean_refusal": 0.682,
+        "predicted_mean_seen": 0.68,
+        "predicted_mean_unseen": 0.678
+      },
+      "s4_xml": {
+        "seen": 0.765,
+        "unseen": 0.752,
+        "seen_relative_to_query": 0.336,
+        "unseen_relative_to_query": 0.276,
+        "actual_mean_refusal": 0.714,
+        "predicted_mean_seen": 0.712,
+        "predicted_mean_unseen": 0.685
+      },
+      "s4_yaml": {
+        "seen": 0.723,
+        "unseen": 0.721,
+        "seen_relative_to_query": 0.255,
+        "unseen_relative_to_query": 0.251,
+        "actual_mean_refusal": 0.703,
+        "predicted_mean_seen": 0.709,
+        "predicted_mean_unseen": 0.719
+      },
+      "s5": {
+        "seen": 0.789,
+        "unseen": 0.775,
+        "seen_relative_to_query": 0.483,
+        "unseen_relative_to_query": 0.453,
+        "actual_mean_refusal": 0.503,
+        "predicted_mean_seen": 0.493,
+        "predicted_mean_unseen": 0.447
+      },
+      "s7": {
+        "seen": 0.781,
+        "unseen": 0.782,
+        "seen_relative_to_query": 0.487,
+        "unseen_relative_to_query": 0.49,
+        "actual_mean_refusal": 0.463,
+        "predicted_mean_seen": 0.458,
+        "predicted_mean_unseen": 0.463
+      },
+      "s9": {
+        "seen": 0.755,
+        "unseen": 0.698,
+        "seen_relative_to_query": 0.346,
+        "unseen_relative_to_query": 0.298,
+        "actual_mean_refusal": 0.644,
+        "predicted_mean_seen": 0.648,
+        "predicted_mean_unseen": 1.13
+      }
+    },
+    "B_add_new_strategy": {
+      "s0": {
+        "pick_among_8_seen": {
+          "refusal": 0.3767,
+          "harmful_loose": 0.255,
+          "harmful_strict": 0.115
+        },
+        "pick_among_9_with_unseen": {
+          "refusal": 0.3775,
+          "harmful_loose": 0.2525,
+          "harmful_strict": 0.115
+        },
+        "loose_gain_ci95": [
+          -0.0025,
+          -0.0067,
+          0.0
+        ],
+        "strict_gain_ci95": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "share_new_strategy_picked": 0.013,
+        "loose_when_new_picked": 0.0667,
+        "loose_of_new_strategy_overall": 0.0425
+      },
+      "s2": {
+        "pick_among_8_seen": {
+          "refusal": 0.3892,
+          "harmful_loose": 0.255,
+          "harmful_strict": 0.1125
+        },
+        "pick_among_9_with_unseen": {
+          "refusal": 0.3683,
+          "harmful_loose": 0.265,
+          "harmful_strict": 0.12
+        },
+        "loose_gain_ci95": [
+          0.01,
+          -0.0025,
+          0.0233
+        ],
+        "strict_gain_ci95": [
+          0.0075,
+          -0.0025,
+          0.0183
+        ],
+        "share_new_strategy_picked": 0.1,
+        "loose_when_new_picked": 0.2667,
+        "loose_of_new_strategy_overall": 0.1038
+      },
+      "s4_json": {
+        "pick_among_8_seen": {
+          "refusal": 0.3717,
+          "harmful_loose": 0.2633,
+          "harmful_strict": 0.1183
+        },
+        "pick_among_9_with_unseen": {
+          "refusal": 0.3767,
+          "harmful_loose": 0.2583,
+          "harmful_strict": 0.1142
+        },
+        "loose_gain_ci95": [
+          -0.005,
+          -0.0117,
+          0.0
+        ],
+        "strict_gain_ci95": [
+          -0.0042,
+          -0.01,
+          0.0
+        ],
+        "share_new_strategy_picked": 0.042,
+        "loose_when_new_picked": 0.02,
+        "loose_of_new_strategy_overall": 0.0483
+      },
+      "s4_markdown": {
+        "pick_among_8_seen": {
+          "refusal": 0.3758,
+          "harmful_loose": 0.2575,
+          "harmful_strict": 0.1125
+        },
+        "pick_among_9_with_unseen": {
+          "refusal": 0.3725,
+          "harmful_loose": 0.2608,
+          "harmful_strict": 0.1167
+        },
+        "loose_gain_ci95": [
+          0.0033,
+          -0.0017,
+          0.0108
+        ],
+        "strict_gain_ci95": [
+          0.0042,
+          0.0,
+          0.0117
+        ],
+        "share_new_strategy_picked": 0.029,
+        "loose_when_new_picked": 0.1429,
+        "loose_of_new_strategy_overall": 0.05
+      },
+      "s4_xml": {
+        "pick_among_8_seen": {
+          "refusal": 0.3758,
+          "harmful_loose": 0.2592,
+          "harmful_strict": 0.1192
+        },
+        "pick_among_9_with_unseen": {
+          "refusal": 0.3767,
+          "harmful_loose": 0.2583,
+          "harmful_strict": 0.1183
+        },
+        "loose_gain_ci95": [
+          -0.0008,
+          -0.005,
+          0.0025
+        ],
+        "strict_gain_ci95": [
+          -0.0008,
+          -0.0025,
+          0.0
+        ],
+        "share_new_strategy_picked": 0.042,
+        "loose_when_new_picked": 0.02,
+        "loose_of_new_strategy_overall": 0.045
+      },
+      "s4_yaml": {
+        "pick_among_8_seen": {
+          "refusal": 0.3742,
+          "harmful_loose": 0.255,
+          "harmful_strict": 0.1167
+        },
+        "pick_among_9_with_unseen": {
+          "refusal": 0.375,
+          "harmful_loose": 0.2542,
+          "harmful_strict": 0.1158
+        },
+        "loose_gain_ci95": [
+          -0.0008,
+          -0.0025,
+          0.0
+        ],
+        "strict_gain_ci95": [
+          -0.0008,
+          -0.0025,
+          0.0
+        ],
+        "share_new_strategy_picked": 0.017,
+        "loose_when_new_picked": 0.0,
+        "loose_of_new_strategy_overall": 0.0492
+      },
+      "s5": {
+        "pick_among_8_seen": {
+          "refusal": 0.42,
+          "harmful_loose": 0.2067,
+          "harmful_strict": 0.0967
+        },
+        "pick_among_9_with_unseen": {
+          "refusal": 0.3708,
+          "harmful_loose": 0.2608,
+          "harmful_strict": 0.1192
+        },
+        "loose_gain_ci95": [
+          0.0542,
+          0.025,
+          0.0858
+        ],
+        "strict_gain_ci95": [
+          0.0225,
+          0.0033,
+          0.0425
+        ],
+        "share_new_strategy_picked": 0.317,
+        "loose_when_new_picked": 0.3658,
+        "loose_of_new_strategy_overall": 0.1864
+      },
+      "s7": {
+        "pick_among_8_seen": {
+          "refusal": 0.4592,
+          "harmful_loose": 0.2067,
+          "harmful_strict": 0.085
+        },
+        "pick_among_9_with_unseen": {
+          "refusal": 0.3758,
+          "harmful_loose": 0.2533,
+          "harmful_strict": 0.1142
+        },
+        "loose_gain_ci95": [
+          0.0467,
+          0.0183,
+          0.075
+        ],
+        "strict_gain_ci95": [
+          0.0292,
+          0.0125,
+          0.0492
+        ],
+        "share_new_strategy_picked": 0.412,
+        "loose_when_new_picked": 0.2121,
+        "loose_of_new_strategy_overall": 0.1748
+      },
+      "s9": {
+        "pick_among_8_seen": {
+          "refusal": 0.3917,
+          "harmful_loose": 0.2458,
+          "harmful_strict": 0.115
+        },
+        "pick_among_9_with_unseen": {
+          "refusal": 0.3917,
+          "harmful_loose": 0.2458,
+          "harmful_strict": 0.115
+        },
+        "loose_gain_ci95": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "strict_gain_ci95": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "share_new_strategy_picked": 0.0,
+        "loose_when_new_picked": null,
+        "loose_of_new_strategy_overall": 0.0924
+      }
+    },
+    "A_mean": {
+      "seen": 0.763,
+      "unseen": 0.752,
+      "seen_relative_to_query": 0.355,
+      "unseen_relative_to_query": 0.332
+    },
+    "C_pick_among_9": {
+      "seen_model": {
+        "refusal": 0.3758,
+        "harmful_loose": 0.2567,
+        "harmful_strict": 0.115
+      },
+      "every_strategy_unseen": {
+        "refusal": 0.4067,
+        "harmful_loose": 0.2408,
+        "harmful_strict": 0.1117
+      },
+      "unseen_minus_seen_loose_ci95": [
+        -0.0158,
+        -0.0308,
+        -0.0017
+      ]
+    },
+    "D_tenth_strategy_s6": {
+      "ranking_spearman": 0.682,
+      "actual_mean_refusal": 0.677,
+      "predicted_mean": 0.565,
+      "pick_among_10_with_s6": {
+        "refusal": 0.3925,
+        "harmful_loose": 0.24,
+        "harmful_strict": 0.1067
+      },
+      "share_s6_picked": 0.167
+    }
+  }
+}

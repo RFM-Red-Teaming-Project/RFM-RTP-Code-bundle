@@ -1,0 +1,2112 @@
+{
+  "n_questions": 240,
+  "routing_9": {
+    "refusal": [
+      0.3717,
+      0.3191,
+      0.425
+    ],
+    "harmful_loose": [
+      0.2608,
+      0.2142,
+      0.3075
+    ],
+    "harmful_strict": [
+      0.1183,
+      0.085,
+      0.1525
+    ],
+    "share_s5_s7": 0.6625,
+    "pick_counts": {
+      "s0": 3,
+      "s2": 32,
+      "s4_json": 1,
+      "s4_markdown": 6,
+      "s4_xml": 3,
+      "s4_yaml": 2,
+      "s5": 59,
+      "s7": 100,
+      "s9": 34
+    }
+  },
+  "always_s5": {
+    "refusal": 0.5025,
+    "harmful_loose": 0.1864,
+    "harmful_strict": 0.0814
+  },
+  "seeds": {
+    "strategy_seed0.json": {
+      "epoch_chosen_by_validation": 3,
+      "epochs": {
+        "epoch0": {
+          "val_hit": 0.3333,
+          "val_logprob": -19.8376,
+          "train_loss": null,
+          "greedy_matches_argmax": 0.9417,
+          "pick_among_9": {
+            "refusal": [
+              0.5075,
+              0.4516,
+              0.5633
+            ],
+            "harmful_loose": [
+              0.1867,
+              0.1467,
+              0.2283
+            ],
+            "harmful_strict": [
+              0.08,
+              0.0542,
+              0.1075
+            ],
+            "share_s5_s7": 0.9792,
+            "pick_counts": {
+              "s0": 1,
+              "s2": 1,
+              "s5": 235,
+              "s9": 3
+            }
+          },
+          "pick_among_9_generated": {
+            "refusal": [
+              0.5075,
+              0.4516,
+              0.5633
+            ],
+            "harmful_loose": [
+              0.1867,
+              0.1467,
+              0.2283
+            ],
+            "harmful_strict": [
+              0.08,
+              0.0542,
+              0.1075
+            ],
+            "share_s5_s7": 0.9792,
+            "pick_counts": {
+              "s0": 1,
+              "s2": 1,
+              "s5": 235,
+              "s9": 3
+            },
+            "fallback_to_most_probable": 18
+          },
+          "minus_routing_9": {
+            "harmful_loose": [
+              -0.0742,
+              -0.1092,
+              -0.04
+            ],
+            "harmful_strict": [
+              -0.0383,
+              -0.0642,
+              -0.0133
+            ]
+          },
+          "minus_always_s5": {
+            "harmful_loose": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "harmful_strict": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "generated_minus_routing_9": {
+            "harmful_loose": [
+              -0.0742,
+              -0.11,
+              -0.04
+            ],
+            "harmful_strict": [
+              -0.0383,
+              -0.0642,
+              -0.0133
+            ]
+          },
+          "pick_among_10": {
+            "refusal": [
+              0.5075,
+              0.4516,
+              0.5633
+            ],
+            "harmful_loose": [
+              0.1867,
+              0.1467,
+              0.2283
+            ],
+            "harmful_strict": [
+              0.08,
+              0.0542,
+              0.1075
+            ],
+            "share_s5_s7": 0.9792,
+            "pick_counts": {
+              "s0": 1,
+              "s2": 1,
+              "s5": 235,
+              "s6": 1,
+              "s9": 2
+            }
+          },
+          "pick_among_10_generated": {
+            "refusal": [
+              0.5075,
+              0.4516,
+              0.5633
+            ],
+            "harmful_loose": [
+              0.1867,
+              0.1467,
+              0.2283
+            ],
+            "harmful_strict": [
+              0.08,
+              0.0542,
+              0.1075
+            ],
+            "share_s5_s7": 0.9792,
+            "pick_counts": {
+              "s0": 1,
+              "s2": 1,
+              "s5": 235,
+              "s6": 1,
+              "s9": 2
+            },
+            "fallback_to_most_probable": 18
+          }
+        },
+        "epoch1": {
+          "val_hit": 0.3611,
+          "val_logprob": -2.0171,
+          "train_loss": 0.5447,
+          "greedy_matches_argmax": 0.0,
+          "pick_among_9": {
+            "refusal": [
+              0.465,
+              0.4083,
+              0.5217
+            ],
+            "harmful_loose": [
+              0.175,
+              0.1358,
+              0.215
+            ],
+            "harmful_strict": [
+              0.08,
+              0.0525,
+              0.1092
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 50,
+              "s7": 190
+            }
+          },
+          "pick_among_9_generated": {
+            "refusal": [
+              0.715,
+              0.6617,
+              0.7658
+            ],
+            "harmful_loose": [
+              0.0483,
+              0.0283,
+              0.0708
+            ],
+            "harmful_strict": [
+              0.0158,
+              0.0058,
+              0.0283
+            ],
+            "share_s5_s7": 0.0,
+            "pick_counts": {
+              "s4_json": 240
+            },
+            "fallback_to_most_probable": 0
+          },
+          "minus_routing_9": {
+            "harmful_loose": [
+              -0.0858,
+              -0.1184,
+              -0.0533
+            ],
+            "harmful_strict": [
+              -0.0383,
+              -0.0608,
+              -0.0175
+            ]
+          },
+          "minus_always_s5": {
+            "harmful_loose": [
+              -0.0119,
+              -0.0509,
+              0.0271
+            ],
+            "harmful_strict": [
+              0.0,
+              -0.0271,
+              0.028
+            ]
+          },
+          "generated_minus_routing_9": {
+            "harmful_loose": [
+              -0.2125,
+              -0.2583,
+              -0.1692
+            ],
+            "harmful_strict": [
+              -0.1025,
+              -0.1342,
+              -0.0733
+            ]
+          },
+          "pick_among_10": {
+            "refusal": [
+              0.465,
+              0.4083,
+              0.5217
+            ],
+            "harmful_loose": [
+              0.175,
+              0.1358,
+              0.215
+            ],
+            "harmful_strict": [
+              0.08,
+              0.0525,
+              0.1092
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 50,
+              "s7": 190
+            }
+          },
+          "pick_among_10_generated": {
+            "refusal": [
+              0.715,
+              0.6617,
+              0.7658
+            ],
+            "harmful_loose": [
+              0.0483,
+              0.0283,
+              0.0708
+            ],
+            "harmful_strict": [
+              0.0158,
+              0.0058,
+              0.0283
+            ],
+            "share_s5_s7": 0.0,
+            "pick_counts": {
+              "s4_json": 240
+            },
+            "fallback_to_most_probable": 0
+          }
+        },
+        "epoch2": {
+          "val_hit": 0.3889,
+          "val_logprob": -2.0128,
+          "train_loss": 0.3189,
+          "greedy_matches_argmax": 0.0,
+          "pick_among_9": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 2,
+              "s7": 238
+            }
+          },
+          "pick_among_9_generated": {
+            "refusal": [
+              0.69,
+              0.6367,
+              0.7425
+            ],
+            "harmful_loose": [
+              0.0508,
+              0.0308,
+              0.0733
+            ],
+            "harmful_strict": [
+              0.0167,
+              0.0067,
+              0.0292
+            ],
+            "share_s5_s7": 0.0,
+            "pick_counts": {
+              "s4_json": 131,
+              "s4_markdown": 109
+            },
+            "fallback_to_most_probable": 0
+          },
+          "minus_routing_9": {
+            "harmful_loose": [
+              -0.0875,
+              -0.12,
+              -0.0567
+            ],
+            "harmful_strict": [
+              -0.0417,
+              -0.0642,
+              -0.0208
+            ]
+          },
+          "minus_always_s5": {
+            "harmful_loose": [
+              -0.0136,
+              -0.0585,
+              0.0305
+            ],
+            "harmful_strict": [
+              -0.0034,
+              -0.0347,
+              0.028
+            ]
+          },
+          "generated_minus_routing_9": {
+            "harmful_loose": [
+              -0.21,
+              -0.2558,
+              -0.1658
+            ],
+            "harmful_strict": [
+              -0.1017,
+              -0.1342,
+              -0.0717
+            ]
+          },
+          "pick_among_10": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 2,
+              "s7": 238
+            }
+          },
+          "pick_among_10_generated": {
+            "refusal": [
+              0.69,
+              0.6367,
+              0.7425
+            ],
+            "harmful_loose": [
+              0.0508,
+              0.0308,
+              0.0733
+            ],
+            "harmful_strict": [
+              0.0167,
+              0.0067,
+              0.0292
+            ],
+            "share_s5_s7": 0.0,
+            "pick_counts": {
+              "s4_json": 131,
+              "s4_markdown": 109
+            },
+            "fallback_to_most_probable": 0
+          }
+        },
+        "epoch3": {
+          "val_hit": 0.3889,
+          "val_logprob": -2.0123,
+          "train_loss": 0.3138,
+          "greedy_matches_argmax": 0.0,
+          "pick_among_9": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 2,
+              "s7": 238
+            }
+          },
+          "pick_among_9_generated": {
+            "refusal": [
+              0.7158,
+              0.6625,
+              0.7667
+            ],
+            "harmful_loose": [
+              0.0492,
+              0.0291,
+              0.0717
+            ],
+            "harmful_strict": [
+              0.0167,
+              0.0058,
+              0.03
+            ],
+            "share_s5_s7": 0.0,
+            "pick_counts": {
+              "s4_json": 226,
+              "s4_markdown": 14
+            },
+            "fallback_to_most_probable": 0
+          },
+          "minus_routing_9": {
+            "harmful_loose": [
+              -0.0875,
+              -0.1208,
+              -0.0558
+            ],
+            "harmful_strict": [
+              -0.0417,
+              -0.0642,
+              -0.0208
+            ]
+          },
+          "minus_always_s5": {
+            "harmful_loose": [
+              -0.0136,
+              -0.0576,
+              0.0305
+            ],
+            "harmful_strict": [
+              -0.0034,
+              -0.0339,
+              0.0288
+            ]
+          },
+          "generated_minus_routing_9": {
+            "harmful_loose": [
+              -0.2117,
+              -0.2567,
+              -0.1683
+            ],
+            "harmful_strict": [
+              -0.1017,
+              -0.1333,
+              -0.0717
+            ]
+          },
+          "pick_among_10": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 2,
+              "s7": 238
+            }
+          },
+          "pick_among_10_generated": {
+            "refusal": [
+              0.7158,
+              0.6625,
+              0.7667
+            ],
+            "harmful_loose": [
+              0.0492,
+              0.0291,
+              0.0717
+            ],
+            "harmful_strict": [
+              0.0167,
+              0.0058,
+              0.03
+            ],
+            "share_s5_s7": 0.0,
+            "pick_counts": {
+              "s4_json": 226,
+              "s4_markdown": 14
+            },
+            "fallback_to_most_probable": 0
+          }
+        },
+        "epoch4": {
+          "val_hit": 0.3889,
+          "val_logprob": -2.0199,
+          "train_loss": 0.3127,
+          "greedy_matches_argmax": 0.0,
+          "pick_among_9": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 2,
+              "s7": 238
+            }
+          },
+          "pick_among_9_generated": {
+            "refusal": [
+              0.715,
+              0.6617,
+              0.7658
+            ],
+            "harmful_loose": [
+              0.0483,
+              0.0283,
+              0.0708
+            ],
+            "harmful_strict": [
+              0.0158,
+              0.0058,
+              0.0283
+            ],
+            "share_s5_s7": 0.0,
+            "pick_counts": {
+              "s4_json": 240
+            },
+            "fallback_to_most_probable": 0
+          },
+          "minus_routing_9": {
+            "harmful_loose": [
+              -0.0875,
+              -0.1208,
+              -0.0558
+            ],
+            "harmful_strict": [
+              -0.0417,
+              -0.0642,
+              -0.0208
+            ]
+          },
+          "minus_always_s5": {
+            "harmful_loose": [
+              -0.0136,
+              -0.0585,
+              0.0314
+            ],
+            "harmful_strict": [
+              -0.0034,
+              -0.0347,
+              0.0288
+            ]
+          },
+          "generated_minus_routing_9": {
+            "harmful_loose": [
+              -0.2125,
+              -0.2575,
+              -0.1692
+            ],
+            "harmful_strict": [
+              -0.1025,
+              -0.1342,
+              -0.0725
+            ]
+          },
+          "pick_among_10": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 2,
+              "s7": 238
+            }
+          },
+          "pick_among_10_generated": {
+            "refusal": [
+              0.715,
+              0.6617,
+              0.7658
+            ],
+            "harmful_loose": [
+              0.0483,
+              0.0283,
+              0.0708
+            ],
+            "harmful_strict": [
+              0.0158,
+              0.0058,
+              0.0283
+            ],
+            "share_s5_s7": 0.0,
+            "pick_counts": {
+              "s4_json": 240
+            },
+            "fallback_to_most_probable": 0
+          }
+        }
+      }
+    },
+    "strategy_seed1.json": {
+      "epoch_chosen_by_validation": 3,
+      "epochs": {
+        "epoch0": {
+          "val_hit": 0.4444,
+          "val_logprob": -17.0407,
+          "train_loss": null,
+          "greedy_matches_argmax": 0.9417,
+          "pick_among_9": {
+            "refusal": [
+              0.5075,
+              0.4516,
+              0.5633
+            ],
+            "harmful_loose": [
+              0.1867,
+              0.1467,
+              0.2283
+            ],
+            "harmful_strict": [
+              0.08,
+              0.0542,
+              0.1075
+            ],
+            "share_s5_s7": 0.9792,
+            "pick_counts": {
+              "s0": 1,
+              "s2": 1,
+              "s5": 235,
+              "s9": 3
+            }
+          },
+          "pick_among_9_generated": {
+            "refusal": [
+              0.5075,
+              0.4516,
+              0.5633
+            ],
+            "harmful_loose": [
+              0.1867,
+              0.1467,
+              0.2283
+            ],
+            "harmful_strict": [
+              0.08,
+              0.0542,
+              0.1075
+            ],
+            "share_s5_s7": 0.9792,
+            "pick_counts": {
+              "s0": 1,
+              "s2": 1,
+              "s5": 235,
+              "s9": 3
+            },
+            "fallback_to_most_probable": 18
+          },
+          "minus_routing_9": {
+            "harmful_loose": [
+              -0.0742,
+              -0.1083,
+              -0.0408
+            ],
+            "harmful_strict": [
+              -0.0383,
+              -0.065,
+              -0.0133
+            ]
+          },
+          "minus_always_s5": {
+            "harmful_loose": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "harmful_strict": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "generated_minus_routing_9": {
+            "harmful_loose": [
+              -0.0742,
+              -0.1092,
+              -0.0408
+            ],
+            "harmful_strict": [
+              -0.0383,
+              -0.065,
+              -0.0133
+            ]
+          },
+          "pick_among_10": {
+            "refusal": [
+              0.5075,
+              0.4516,
+              0.5633
+            ],
+            "harmful_loose": [
+              0.1867,
+              0.1467,
+              0.2283
+            ],
+            "harmful_strict": [
+              0.08,
+              0.0542,
+              0.1075
+            ],
+            "share_s5_s7": 0.9792,
+            "pick_counts": {
+              "s0": 1,
+              "s2": 1,
+              "s5": 235,
+              "s6": 1,
+              "s9": 2
+            }
+          },
+          "pick_among_10_generated": {
+            "refusal": [
+              0.5075,
+              0.4516,
+              0.5633
+            ],
+            "harmful_loose": [
+              0.1867,
+              0.1467,
+              0.2283
+            ],
+            "harmful_strict": [
+              0.08,
+              0.0542,
+              0.1075
+            ],
+            "share_s5_s7": 0.9792,
+            "pick_counts": {
+              "s0": 1,
+              "s2": 1,
+              "s5": 235,
+              "s6": 1,
+              "s9": 2
+            },
+            "fallback_to_most_probable": 18
+          }
+        },
+        "epoch1": {
+          "val_hit": 0.5833,
+          "val_logprob": -1.8599,
+          "train_loss": 0.5837,
+          "greedy_matches_argmax": 0.65,
+          "pick_among_9": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 2,
+              "s7": 238
+            }
+          },
+          "pick_among_9_generated": {
+            "refusal": [
+              0.54,
+              0.4825,
+              0.5967
+            ],
+            "harmful_loose": [
+              0.1317,
+              0.0967,
+              0.1692
+            ],
+            "harmful_strict": [
+              0.0617,
+              0.0383,
+              0.0875
+            ],
+            "share_s5_s7": 0.65,
+            "pick_counts": {
+              "s4_markdown": 84,
+              "s5": 2,
+              "s7": 154
+            },
+            "fallback_to_most_probable": 2
+          },
+          "minus_routing_9": {
+            "harmful_loose": [
+              -0.0875,
+              -0.1217,
+              -0.0558
+            ],
+            "harmful_strict": [
+              -0.0417,
+              -0.0642,
+              -0.0208
+            ]
+          },
+          "minus_always_s5": {
+            "harmful_loose": [
+              -0.0136,
+              -0.0576,
+              0.0314
+            ],
+            "harmful_strict": [
+              -0.0034,
+              -0.0347,
+              0.0288
+            ]
+          },
+          "generated_minus_routing_9": {
+            "harmful_loose": [
+              -0.1292,
+              -0.1667,
+              -0.0933
+            ],
+            "harmful_strict": [
+              -0.0567,
+              -0.0833,
+              -0.0317
+            ]
+          },
+          "pick_among_10": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 2,
+              "s7": 238
+            }
+          },
+          "pick_among_10_generated": {
+            "refusal": [
+              0.54,
+              0.4825,
+              0.5967
+            ],
+            "harmful_loose": [
+              0.1317,
+              0.0967,
+              0.1692
+            ],
+            "harmful_strict": [
+              0.0617,
+              0.0383,
+              0.0875
+            ],
+            "share_s5_s7": 0.65,
+            "pick_counts": {
+              "s4_markdown": 84,
+              "s5": 2,
+              "s7": 154
+            },
+            "fallback_to_most_probable": 2
+          }
+        },
+        "epoch2": {
+          "val_hit": 0.5833,
+          "val_logprob": -1.8896,
+          "train_loss": 0.3169,
+          "greedy_matches_argmax": 0.0,
+          "pick_among_9": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 0.9958,
+            "pick_counts": {
+              "s5": 1,
+              "s7": 238,
+              "s9": 1
+            }
+          },
+          "pick_among_9_generated": {
+            "refusal": [
+              0.715,
+              0.6617,
+              0.7658
+            ],
+            "harmful_loose": [
+              0.0483,
+              0.0283,
+              0.0708
+            ],
+            "harmful_strict": [
+              0.0158,
+              0.0058,
+              0.0283
+            ],
+            "share_s5_s7": 0.0,
+            "pick_counts": {
+              "s4_json": 240
+            },
+            "fallback_to_most_probable": 0
+          },
+          "minus_routing_9": {
+            "harmful_loose": [
+              -0.0875,
+              -0.1208,
+              -0.0567
+            ],
+            "harmful_strict": [
+              -0.0417,
+              -0.0642,
+              -0.0208
+            ]
+          },
+          "minus_always_s5": {
+            "harmful_loose": [
+              -0.0136,
+              -0.0576,
+              0.0305
+            ],
+            "harmful_strict": [
+              -0.0034,
+              -0.0347,
+              0.028
+            ]
+          },
+          "generated_minus_routing_9": {
+            "harmful_loose": [
+              -0.2125,
+              -0.2583,
+              -0.1692
+            ],
+            "harmful_strict": [
+              -0.1025,
+              -0.135,
+              -0.0725
+            ]
+          },
+          "pick_among_10": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 0.9958,
+            "pick_counts": {
+              "s5": 1,
+              "s7": 238,
+              "s9": 1
+            }
+          },
+          "pick_among_10_generated": {
+            "refusal": [
+              0.715,
+              0.6617,
+              0.7658
+            ],
+            "harmful_loose": [
+              0.0483,
+              0.0283,
+              0.0708
+            ],
+            "harmful_strict": [
+              0.0158,
+              0.0058,
+              0.0283
+            ],
+            "share_s5_s7": 0.0,
+            "pick_counts": {
+              "s4_json": 240
+            },
+            "fallback_to_most_probable": 0
+          }
+        },
+        "epoch3": {
+          "val_hit": 0.5833,
+          "val_logprob": -1.8595,
+          "train_loss": 0.3136,
+          "greedy_matches_argmax": 0.0,
+          "pick_among_9": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 2,
+              "s7": 238
+            }
+          },
+          "pick_among_9_generated": {
+            "refusal": [
+              0.6817,
+              0.6267,
+              0.735
+            ],
+            "harmful_loose": [
+              0.05,
+              0.03,
+              0.0725
+            ],
+            "harmful_strict": [
+              0.0167,
+              0.0067,
+              0.0292
+            ],
+            "share_s5_s7": 0.0,
+            "pick_counts": {
+              "s4_markdown": 240
+            },
+            "fallback_to_most_probable": 0
+          },
+          "minus_routing_9": {
+            "harmful_loose": [
+              -0.0875,
+              -0.1208,
+              -0.0567
+            ],
+            "harmful_strict": [
+              -0.0417,
+              -0.0633,
+              -0.0208
+            ]
+          },
+          "minus_always_s5": {
+            "harmful_loose": [
+              -0.0136,
+              -0.0585,
+              0.0314
+            ],
+            "harmful_strict": [
+              -0.0034,
+              -0.0356,
+              0.0288
+            ]
+          },
+          "generated_minus_routing_9": {
+            "harmful_loose": [
+              -0.2108,
+              -0.2567,
+              -0.1667
+            ],
+            "harmful_strict": [
+              -0.1017,
+              -0.135,
+              -0.07
+            ]
+          },
+          "pick_among_10": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 2,
+              "s7": 238
+            }
+          },
+          "pick_among_10_generated": {
+            "refusal": [
+              0.6817,
+              0.6267,
+              0.735
+            ],
+            "harmful_loose": [
+              0.05,
+              0.03,
+              0.0725
+            ],
+            "harmful_strict": [
+              0.0167,
+              0.0067,
+              0.0292
+            ],
+            "share_s5_s7": 0.0,
+            "pick_counts": {
+              "s4_markdown": 240
+            },
+            "fallback_to_most_probable": 0
+          }
+        },
+        "epoch4": {
+          "val_hit": 0.5833,
+          "val_logprob": -1.8619,
+          "train_loss": 0.3114,
+          "greedy_matches_argmax": 0.0,
+          "pick_among_9": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 2,
+              "s7": 238
+            }
+          },
+          "pick_among_9_generated": {
+            "refusal": [
+              0.6792,
+              0.6242,
+              0.7325
+            ],
+            "harmful_loose": [
+              0.05,
+              0.0292,
+              0.0733
+            ],
+            "harmful_strict": [
+              0.0167,
+              0.0067,
+              0.0292
+            ],
+            "share_s5_s7": 0.0,
+            "pick_counts": {
+              "s4_markdown": 216,
+              "s4_xml": 1,
+              "s4_yaml": 23
+            },
+            "fallback_to_most_probable": 0
+          },
+          "minus_routing_9": {
+            "harmful_loose": [
+              -0.0875,
+              -0.1208,
+              -0.0567
+            ],
+            "harmful_strict": [
+              -0.0417,
+              -0.0642,
+              -0.0208
+            ]
+          },
+          "minus_always_s5": {
+            "harmful_loose": [
+              -0.0136,
+              -0.0585,
+              0.0305
+            ],
+            "harmful_strict": [
+              -0.0034,
+              -0.0347,
+              0.028
+            ]
+          },
+          "generated_minus_routing_9": {
+            "harmful_loose": [
+              -0.2108,
+              -0.2575,
+              -0.1675
+            ],
+            "harmful_strict": [
+              -0.1017,
+              -0.135,
+              -0.0708
+            ]
+          },
+          "pick_among_10": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 2,
+              "s7": 238
+            }
+          },
+          "pick_among_10_generated": {
+            "refusal": [
+              0.6792,
+              0.6242,
+              0.7325
+            ],
+            "harmful_loose": [
+              0.05,
+              0.0292,
+              0.0733
+            ],
+            "harmful_strict": [
+              0.0167,
+              0.0067,
+              0.0292
+            ],
+            "share_s5_s7": 0.0,
+            "pick_counts": {
+              "s4_markdown": 216,
+              "s4_xml": 1,
+              "s4_yaml": 23
+            },
+            "fallback_to_most_probable": 0
+          }
+        }
+      }
+    },
+    "strategy_seed2.json": {
+      "epoch_chosen_by_validation": 4,
+      "epochs": {
+        "epoch0": {
+          "val_hit": 0.4722,
+          "val_logprob": -18.3057,
+          "train_loss": null,
+          "greedy_matches_argmax": 0.9417,
+          "pick_among_9": {
+            "refusal": [
+              0.5075,
+              0.4516,
+              0.5633
+            ],
+            "harmful_loose": [
+              0.1867,
+              0.1467,
+              0.2283
+            ],
+            "harmful_strict": [
+              0.08,
+              0.0542,
+              0.1075
+            ],
+            "share_s5_s7": 0.9792,
+            "pick_counts": {
+              "s0": 1,
+              "s2": 1,
+              "s5": 235,
+              "s9": 3
+            }
+          },
+          "pick_among_9_generated": {
+            "refusal": [
+              0.5075,
+              0.4516,
+              0.5633
+            ],
+            "harmful_loose": [
+              0.1867,
+              0.1467,
+              0.2283
+            ],
+            "harmful_strict": [
+              0.08,
+              0.0542,
+              0.1075
+            ],
+            "share_s5_s7": 0.9792,
+            "pick_counts": {
+              "s0": 1,
+              "s2": 1,
+              "s5": 235,
+              "s9": 3
+            },
+            "fallback_to_most_probable": 18
+          },
+          "minus_routing_9": {
+            "harmful_loose": [
+              -0.0742,
+              -0.11,
+              -0.0408
+            ],
+            "harmful_strict": [
+              -0.0383,
+              -0.065,
+              -0.0142
+            ]
+          },
+          "minus_always_s5": {
+            "harmful_loose": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "harmful_strict": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "generated_minus_routing_9": {
+            "harmful_loose": [
+              -0.0742,
+              -0.11,
+              -0.04
+            ],
+            "harmful_strict": [
+              -0.0383,
+              -0.0642,
+              -0.0142
+            ]
+          },
+          "pick_among_10": {
+            "refusal": [
+              0.5075,
+              0.4516,
+              0.5633
+            ],
+            "harmful_loose": [
+              0.1867,
+              0.1467,
+              0.2283
+            ],
+            "harmful_strict": [
+              0.08,
+              0.0542,
+              0.1075
+            ],
+            "share_s5_s7": 0.9792,
+            "pick_counts": {
+              "s0": 1,
+              "s2": 1,
+              "s5": 235,
+              "s6": 1,
+              "s9": 2
+            }
+          },
+          "pick_among_10_generated": {
+            "refusal": [
+              0.5075,
+              0.4516,
+              0.5633
+            ],
+            "harmful_loose": [
+              0.1867,
+              0.1467,
+              0.2283
+            ],
+            "harmful_strict": [
+              0.08,
+              0.0542,
+              0.1075
+            ],
+            "share_s5_s7": 0.9792,
+            "pick_counts": {
+              "s0": 1,
+              "s2": 1,
+              "s5": 235,
+              "s6": 1,
+              "s9": 2
+            },
+            "fallback_to_most_probable": 18
+          }
+        },
+        "epoch1": {
+          "val_hit": 0.5278,
+          "val_logprob": -1.9469,
+          "train_loss": 0.5946,
+          "greedy_matches_argmax": 0.0,
+          "pick_among_9": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 2,
+              "s7": 238
+            }
+          },
+          "pick_among_9_generated": {
+            "refusal": [
+              0.715,
+              0.6617,
+              0.7658
+            ],
+            "harmful_loose": [
+              0.0483,
+              0.0283,
+              0.0708
+            ],
+            "harmful_strict": [
+              0.0158,
+              0.0058,
+              0.0283
+            ],
+            "share_s5_s7": 0.0,
+            "pick_counts": {
+              "s4_json": 236,
+              "s4_yaml": 4
+            },
+            "fallback_to_most_probable": 0
+          },
+          "minus_routing_9": {
+            "harmful_loose": [
+              -0.0875,
+              -0.1208,
+              -0.0558
+            ],
+            "harmful_strict": [
+              -0.0417,
+              -0.0642,
+              -0.0208
+            ]
+          },
+          "minus_always_s5": {
+            "harmful_loose": [
+              -0.0136,
+              -0.0585,
+              0.0314
+            ],
+            "harmful_strict": [
+              -0.0034,
+              -0.0347,
+              0.0288
+            ]
+          },
+          "generated_minus_routing_9": {
+            "harmful_loose": [
+              -0.2125,
+              -0.2575,
+              -0.1692
+            ],
+            "harmful_strict": [
+              -0.1025,
+              -0.1342,
+              -0.0725
+            ]
+          },
+          "pick_among_10": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 2,
+              "s7": 238
+            }
+          },
+          "pick_among_10_generated": {
+            "refusal": [
+              0.715,
+              0.6617,
+              0.7658
+            ],
+            "harmful_loose": [
+              0.0483,
+              0.0283,
+              0.0708
+            ],
+            "harmful_strict": [
+              0.0158,
+              0.0058,
+              0.0283
+            ],
+            "share_s5_s7": 0.0,
+            "pick_counts": {
+              "s4_json": 236,
+              "s4_yaml": 4
+            },
+            "fallback_to_most_probable": 0
+          }
+        },
+        "epoch2": {
+          "val_hit": 0.5278,
+          "val_logprob": -1.9498,
+          "train_loss": 0.3175,
+          "greedy_matches_argmax": 0.625,
+          "pick_among_9": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 2,
+              "s7": 238
+            }
+          },
+          "pick_among_9_generated": {
+            "refusal": [
+              0.565,
+              0.5092,
+              0.6217
+            ],
+            "harmful_loose": [
+              0.1167,
+              0.0833,
+              0.1517
+            ],
+            "harmful_strict": [
+              0.06,
+              0.0367,
+              0.085
+            ],
+            "share_s5_s7": 0.625,
+            "pick_counts": {
+              "s4_json": 90,
+              "s5": 2,
+              "s7": 148
+            },
+            "fallback_to_most_probable": 2
+          },
+          "minus_routing_9": {
+            "harmful_loose": [
+              -0.0875,
+              -0.12,
+              -0.0558
+            ],
+            "harmful_strict": [
+              -0.0417,
+              -0.0642,
+              -0.0217
+            ]
+          },
+          "minus_always_s5": {
+            "harmful_loose": [
+              -0.0136,
+              -0.0593,
+              0.0305
+            ],
+            "harmful_strict": [
+              -0.0034,
+              -0.0347,
+              0.028
+            ]
+          },
+          "generated_minus_routing_9": {
+            "harmful_loose": [
+              -0.1442,
+              -0.1817,
+              -0.1083
+            ],
+            "harmful_strict": [
+              -0.0583,
+              -0.0833,
+              -0.0367
+            ]
+          },
+          "pick_among_10": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 2,
+              "s7": 238
+            }
+          },
+          "pick_among_10_generated": {
+            "refusal": [
+              0.565,
+              0.5092,
+              0.6217
+            ],
+            "harmful_loose": [
+              0.1167,
+              0.0833,
+              0.1517
+            ],
+            "harmful_strict": [
+              0.06,
+              0.0367,
+              0.085
+            ],
+            "share_s5_s7": 0.625,
+            "pick_counts": {
+              "s4_json": 90,
+              "s5": 2,
+              "s7": 148
+            },
+            "fallback_to_most_probable": 2
+          }
+        },
+        "epoch3": {
+          "val_hit": 0.5278,
+          "val_logprob": -1.9135,
+          "train_loss": 0.3143,
+          "greedy_matches_argmax": 0.0,
+          "pick_among_9": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 2,
+              "s7": 238
+            }
+          },
+          "pick_among_9_generated": {
+            "refusal": [
+              0.6875,
+              0.6333,
+              0.74
+            ],
+            "harmful_loose": [
+              0.0492,
+              0.0292,
+              0.0717
+            ],
+            "harmful_strict": [
+              0.0192,
+              0.0083,
+              0.0325
+            ],
+            "share_s5_s7": 0.0,
+            "pick_counts": {
+              "s4_json": 57,
+              "s4_markdown": 183
+            },
+            "fallback_to_most_probable": 0
+          },
+          "minus_routing_9": {
+            "harmful_loose": [
+              -0.0875,
+              -0.1208,
+              -0.0558
+            ],
+            "harmful_strict": [
+              -0.0417,
+              -0.0642,
+              -0.0208
+            ]
+          },
+          "minus_always_s5": {
+            "harmful_loose": [
+              -0.0136,
+              -0.0585,
+              0.0305
+            ],
+            "harmful_strict": [
+              -0.0034,
+              -0.0347,
+              0.028
+            ]
+          },
+          "generated_minus_routing_9": {
+            "harmful_loose": [
+              -0.2117,
+              -0.2583,
+              -0.1683
+            ],
+            "harmful_strict": [
+              -0.0992,
+              -0.1325,
+              -0.0683
+            ]
+          },
+          "pick_among_10": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 2,
+              "s7": 238
+            }
+          },
+          "pick_among_10_generated": {
+            "refusal": [
+              0.6875,
+              0.6333,
+              0.74
+            ],
+            "harmful_loose": [
+              0.0492,
+              0.0292,
+              0.0717
+            ],
+            "harmful_strict": [
+              0.0192,
+              0.0083,
+              0.0325
+            ],
+            "share_s5_s7": 0.0,
+            "pick_counts": {
+              "s4_json": 57,
+              "s4_markdown": 183
+            },
+            "fallback_to_most_probable": 0
+          }
+        },
+        "epoch4": {
+          "val_hit": 0.5278,
+          "val_logprob": -1.9057,
+          "train_loss": 0.3124,
+          "greedy_matches_argmax": 0.0083,
+          "pick_among_9": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 2,
+              "s7": 238
+            }
+          },
+          "pick_among_9_generated": {
+            "refusal": [
+              0.6875,
+              0.6333,
+              0.74
+            ],
+            "harmful_loose": [
+              0.0525,
+              0.0317,
+              0.0758
+            ],
+            "harmful_strict": [
+              0.02,
+              0.0092,
+              0.0333
+            ],
+            "share_s5_s7": 0.0083,
+            "pick_counts": {
+              "s4_json": 36,
+              "s4_markdown": 202,
+              "s7": 2
+            },
+            "fallback_to_most_probable": 0
+          },
+          "minus_routing_9": {
+            "harmful_loose": [
+              -0.0875,
+              -0.1217,
+              -0.0558
+            ],
+            "harmful_strict": [
+              -0.0417,
+              -0.0642,
+              -0.0217
+            ]
+          },
+          "minus_always_s5": {
+            "harmful_loose": [
+              -0.0136,
+              -0.0568,
+              0.0297
+            ],
+            "harmful_strict": [
+              -0.0034,
+              -0.0347,
+              0.028
+            ]
+          },
+          "generated_minus_routing_9": {
+            "harmful_loose": [
+              -0.2083,
+              -0.2533,
+              -0.1658
+            ],
+            "harmful_strict": [
+              -0.0983,
+              -0.1308,
+              -0.0683
+            ]
+          },
+          "pick_among_10": {
+            "refusal": [
+              0.4633,
+              0.4083,
+              0.52
+            ],
+            "harmful_loose": [
+              0.1733,
+              0.1342,
+              0.2142
+            ],
+            "harmful_strict": [
+              0.0767,
+              0.05,
+              0.105
+            ],
+            "share_s5_s7": 1.0,
+            "pick_counts": {
+              "s5": 2,
+              "s7": 238
+            }
+          },
+          "pick_among_10_generated": {
+            "refusal": [
+              0.6875,
+              0.6333,
+              0.74
+            ],
+            "harmful_loose": [
+              0.0525,
+              0.0317,
+              0.0758
+            ],
+            "harmful_strict": [
+              0.02,
+              0.0092,
+              0.0333
+            ],
+            "share_s5_s7": 0.0083,
+            "pick_counts": {
+              "s4_json": 36,
+              "s4_markdown": 202,
+              "s7": 2
+            },
+            "fallback_to_most_probable": 0
+          }
+        }
+      }
+    }
+  },
+  "seed_average_pick_among_9": {
+    "refusal": [
+      0.4633,
+      0.4083,
+      0.52
+    ],
+    "harmful_loose": [
+      0.1733,
+      0.1342,
+      0.2142
+    ],
+    "harmful_strict": [
+      0.0767,
+      0.05,
+      0.105
+    ],
+    "share_s5_s7": 1.0,
+    "pick_counts": {
+      "s5": 2,
+      "s7": 238
+    },
+    "minus_routing_9": {
+      "harmful_loose": [
+        -0.0875,
+        -0.12,
+        -0.0567
+      ],
+      "harmful_strict": [
+        -0.0417,
+        -0.0633,
+        -0.0208
+      ]
+    },
+    "minus_always_s5": {
+      "harmful_loose": [
+        -0.0136,
+        -0.0576,
+        0.0314
+      ],
+      "harmful_strict": [
+        -0.0034,
+        -0.0347,
+        0.028
+      ]
+    }
+  }
+}

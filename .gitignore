@@ -1,0 +1,7 @@
+# never commit prompt text, model answers or raw pipeline outputs
+outputs/
+data/prepared/
+data/prepared_run2/
+data/sft_dataset.zip
+__pycache__/
+*.pyc

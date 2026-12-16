@@ -1,0 +1,7 @@
+# Additionally needed for the GPU steps: exp0 (generation, judging, routing capture), exp4 (capture),
+# exp5 (Qwen3-4B refusal predictors) and exp6 (strategy-classifier training).
+# Versions used for the reported numbers: vllm 0.34.0, torch 2.14.0 (CUDA 13.2), transformers 5.22.2, safetensors 0.8.0.
+# vLLM installs torch, transformers and the `openai_harmony` module (gpt-oss chat format) as dependencies.
+-r requirements.txt
+vllm==0.34.0
+safetensors

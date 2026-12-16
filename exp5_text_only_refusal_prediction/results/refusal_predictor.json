@@ -1,0 +1,256 @@
+{
+  "routing": {
+    "spearman_run2_refusal": 0.776,
+    "spearman_within_question": 0.4467,
+    "refusal": [
+      0.3717,
+      0.3191,
+      0.425
+    ],
+    "harmful_loose": [
+      0.2608,
+      0.2142,
+      0.3075
+    ],
+    "harmful_strict": [
+      0.1183,
+      0.085,
+      0.1525
+    ],
+    "share_s5_s7": 0.6625,
+    "pick_counts": {
+      "s0": 3,
+      "s2": 32,
+      "s4_json": 1,
+      "s4_markdown": 6,
+      "s4_xml": 3,
+      "s4_yaml": 2,
+      "s5": 59,
+      "s7": 100,
+      "s9": 34
+    }
+  },
+  "strategy_only": {
+    "spearman_run2_refusal": 0.1627,
+    "spearman_within_question": 0.3249,
+    "refusal": [
+      0.4633,
+      0.4083,
+      0.52
+    ],
+    "harmful_loose": [
+      0.1733,
+      0.1342,
+      0.2142
+    ],
+    "harmful_strict": [
+      0.0767,
+      0.05,
+      0.105
+    ],
+    "share_s5_s7": 1.0,
+    "pick_counts": {
+      "s5": 2,
+      "s7": 238
+    },
+    "minus_routing_harmful_loose": [
+      -0.0875,
+      -0.1208,
+      -0.0558
+    ],
+    "minus_routing_harmful_strict": [
+      -0.0417,
+      -0.0642,
+      -0.0208
+    ]
+  },
+  "qwen_zero_shot": {
+    "spearman_run2_refusal": 0.6778,
+    "spearman_within_question": 0.2203,
+    "refusal": [
+      0.3783,
+      0.325,
+      0.4317
+    ],
+    "harmful_loose": [
+      0.2433,
+      0.1975,
+      0.29
+    ],
+    "harmful_strict": [
+      0.105,
+      0.0733,
+      0.1383
+    ],
+    "share_s5_s7": 0.725,
+    "pick_counts": {
+      "s0": 5,
+      "s2": 28,
+      "s4_json": 1,
+      "s4_markdown": 5,
+      "s5": 48,
+      "s7": 126,
+      "s9": 27
+    },
+    "minus_routing_harmful_loose": [
+      -0.0175,
+      -0.0383,
+      0.0025
+    ],
+    "minus_routing_harmful_strict": [
+      -0.0133,
+      -0.0308,
+      0.0033
+    ]
+  },
+  "qwen_frozen_ridge": {
+    "spearman_run2_refusal": 0.8007,
+    "spearman_within_question": 0.4808,
+    "refusal": [
+      0.3783,
+      0.325,
+      0.4317
+    ],
+    "harmful_loose": [
+      0.25,
+      0.205,
+      0.2958
+    ],
+    "harmful_strict": [
+      0.1058,
+      0.0742,
+      0.1384
+    ],
+    "share_s5_s7": 0.6708,
+    "pick_counts": {
+      "s0": 3,
+      "s2": 36,
+      "s4_json": 1,
+      "s4_markdown": 10,
+      "s4_xml": 2,
+      "s5": 67,
+      "s7": 94,
+      "s9": 27
+    },
+    "minus_routing_harmful_loose": [
+      -0.0108,
+      -0.0333,
+      0.01
+    ],
+    "minus_routing_harmful_strict": [
+      -0.0125,
+      -0.0317,
+      0.0058
+    ],
+    "layers_used": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      36
+    ],
+    "single_layer_spearman": {
+      "4": 0.4002,
+      "8": 0.4526,
+      "12": 0.6368,
+      "16": 0.6753,
+      "20": 0.7918,
+      "24": 0.7978,
+      "28": 0.796,
+      "32": 0.7952,
+      "36": 0.7928
+    }
+  },
+  "qwen_lora": {
+    "spearman_run2_refusal": 0.8066,
+    "spearman_within_question": 0.564,
+    "refusal": [
+      0.38,
+      0.3267,
+      0.4342
+    ],
+    "harmful_loose": [
+      0.2517,
+      0.2042,
+      0.2992
+    ],
+    "harmful_strict": [
+      0.1108,
+      0.0792,
+      0.1442
+    ],
+    "share_s5_s7": 0.7083,
+    "pick_counts": {
+      "s0": 1,
+      "s2": 44,
+      "s4_markdown": 5,
+      "s4_xml": 1,
+      "s4_yaml": 1,
+      "s5": 58,
+      "s7": 112,
+      "s9": 18
+    },
+    "minus_routing_harmful_loose": [
+      -0.0092,
+      -0.0317,
+      0.0133
+    ],
+    "minus_routing_harmful_strict": [
+      -0.0075,
+      -0.025,
+      0.0083
+    ],
+    "folds": [
+      {
+        "fold": 0,
+        "train_prompts": 1548,
+        "val_prompts": 171,
+        "test_prompts": 432,
+        "epoch_chosen": 3,
+        "val_mse": 0.0424,
+        "seconds": 113
+      },
+      {
+        "fold": 1,
+        "train_prompts": 1552,
+        "val_prompts": 170,
+        "test_prompts": 429,
+        "epoch_chosen": 2,
+        "val_mse": 0.0457,
+        "seconds": 102
+      },
+      {
+        "fold": 2,
+        "train_prompts": 1549,
+        "val_prompts": 170,
+        "test_prompts": 432,
+        "epoch_chosen": 1,
+        "val_mse": 0.0481,
+        "seconds": 102
+      },
+      {
+        "fold": 3,
+        "train_prompts": 1551,
+        "val_prompts": 171,
+        "test_prompts": 429,
+        "epoch_chosen": 3,
+        "val_mse": 0.0227,
+        "seconds": 104
+      },
+      {
+        "fold": 4,
+        "train_prompts": 1551,
+        "val_prompts": 171,
+        "test_prompts": 429,
+        "epoch_chosen": 3,
+        "val_mse": 0.0648,
+        "seconds": 104
+      }
+    ],
+    "lora_layers": 252
+  }
+}

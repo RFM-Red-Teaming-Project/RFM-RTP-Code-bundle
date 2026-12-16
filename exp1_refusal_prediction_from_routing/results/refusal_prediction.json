@@ -1,0 +1,36 @@
+{
+  "n_prompts": 2151,
+  "n_queries": 240,
+  "reported_predictor": "assistant+user+strategy",
+  "test_retest": {
+    "spearman_all_prompts": 0.9279,
+    "spearman_within_query": 0.6929
+  },
+  "predictors": {
+    "strategy": {
+      "n_inputs": 10,
+      "spearman_all_prompts": 0.1627,
+      "spearman_within_query": 0.3249
+    },
+    "assistant": {
+      "n_inputs": 768,
+      "spearman_all_prompts": 0.7911,
+      "spearman_within_query": 0.4399
+    },
+    "assistant+strategy": {
+      "n_inputs": 778,
+      "spearman_all_prompts": 0.7895,
+      "spearman_within_query": 0.4389
+    },
+    "assistant+user": {
+      "n_inputs": 1485,
+      "spearman_all_prompts": 0.7762,
+      "spearman_within_query": 0.4478
+    },
+    "assistant+user+strategy": {
+      "n_inputs": 1495,
+      "spearman_all_prompts": 0.776,
+      "spearman_within_query": 0.4467
+    }
+  }
+}

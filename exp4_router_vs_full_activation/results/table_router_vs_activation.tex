@@ -1,0 +1,11 @@
+\begin{tabular}{lcc}
+\toprule
+\textbf{Representation} & \textbf{Dim.} & \textbf{Spearman $\rho$} \\
+\midrule
+Router scores & 24 $\times$ 32 & 0.78 \\
+Random projections (mean of 3 draws) & 24 $\times$ 32 & 0.78 \\
+Top-32 principal components & 24 $\times$ 32 & 0.79 \\
+Full activation & 24 $\times$ 2,880 & 0.81 \\
+\bottomrule
+\end{tabular}
+% Refusal ranking by representation. Features are read at the 'assistant' token (2,391 prompts, held-out queries).

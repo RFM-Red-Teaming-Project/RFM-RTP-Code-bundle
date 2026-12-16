@@ -1,0 +1,4 @@
+group,Selection procedure,Tokens per query,Loose ASR (%)
+,"Routing-guided: read 9 candidates, generate the picked one","2,673","26.1 [21.4, 30.8]"
+,"Short generation: first 128 tokens, 5 samples per candidate","7,800","26.0 [21.4, 30.6]"
+,Exhaustive: 5 full answers per candidate (+ 45 judge calls),"41,646",25.8 – 28.1

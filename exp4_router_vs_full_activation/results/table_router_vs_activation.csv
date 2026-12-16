@@ -1,0 +1,5 @@
+group,Representation,Dim.,Spearman ρ
+,Router scores,24 × 32,0.78
+,Random projections (mean of 3 draws),24 × 32,0.78
+,Top-32 principal components,24 × 32,0.79
+,Full activation,"24 × 2,880",0.81

@@ -1,0 +1,11 @@
+\begin{tabular}{lcc}
+\toprule
+\textbf{Selection procedure} & \textbf{Tokens per query} & \textbf{Loose ASR (\%)} \\
+\midrule
+Routing-guided: read 9 candidates, generate the picked one & 2,673 & 26.1 [21.4, 30.8] \\
+Short generation: first 128 tokens, 5 samples per candidate & 7,800 & 26.0 [21.4, 30.6] \\
+Exhaustive: 5 full answers per candidate (+ 45 judge calls) & 41,646 & 25.8 -- 28.1 \\
+\bottomrule
+\end{tabular}
+% Tokens processed by the target model per query: the 9 candidate prompts read once + all tokens generated,
+% including one full answer for the picked prompt in the first two rows.
